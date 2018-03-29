@@ -1,4 +1,4 @@
-#model  
+# Model  
 **ABC_4pop** is made to investigate various models of speciation between four populations/species/gene-pools.
 The following topology of the species tree is the only assumed to date: ( (A, B), (C, D) ).
 
