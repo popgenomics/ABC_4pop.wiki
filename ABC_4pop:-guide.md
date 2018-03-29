@@ -3,7 +3,7 @@
 The following topology of the species tree is the only assumed to date: ( (A, B), (C, D) ).
 
 ![model](https://github.com/popgenomics/ABC_4pop/blob/master/pictures/model.png)
-
+## Parameters  
 _**Tsplit_AB**_ : time of split between population **A** and population **B**. Units of times are in 4.N generations where N is the effective population size of the reference population (better explained in the original document describing _ms_ [found here](https://snoweye.github.io/phyclust/document/msdoc.pdf))    
 _**Tsplit_CD**_ : time of split between population **C** and population **D**.  
 _**Tsplit**_ : time of split between clade **AB** and clade **CD**.  
