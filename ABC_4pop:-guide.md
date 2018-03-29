@@ -34,7 +34,8 @@ This package requires:
   
 **To run the simulations, simply use the following command:  **
 ABC_4pop.py [model] [migration] [number of multilocus simulations]  
-## **Ex:** ABC_4pop.py SC_2M_2N AC 10  
+  
+**Ex:** ABC_4pop.py SC_2M_2N AC 10  
   
 This example will run 10 multilocus simulations, with a secondary contact between population **A** and **C**.  
 Model in [SI, SC_1M_1N, SC_2M_1N, SC_1M_2N, SC_2M_2N]  
@@ -49,3 +50,6 @@ SC_1M_1N with migration between **B** and **D**.
 SI (no migration)  
 
 ![confusion matrix](https://github.com/popgenomics/ABC_4pop/blob/master/pictures/confusion_matrix.png)  
+  
+In this example, I measured over 5,000 of simulated data under each model the error rate in classification. Errors are lying from 1.5% to 2.76%.  
+  
